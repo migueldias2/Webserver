@@ -255,4 +255,4 @@ chmod -R u+rw www
 
 ## Notes
 
-This project is intended for learning how web servers work internally. It is not meant to replace production-ready servers such as NGINX or Apache.
+This project is intended for learning how web servers work internally. It is not meant to replace production-ready servers such as NGINX or Apache..
